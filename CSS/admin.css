@@ -1,0 +1,1189 @@
+
+/* =================================
+   BASIC SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: rgba(250, 245, 236, 1);
+    color: rgba(41, 35, 31, 1);
+}
+
+
+/* =================================
+   MAIN LAYOUT
+================================= */
+
+.admin-layout {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+
+/* =================================
+   SIDEBAR
+================================= */
+
+.admin-sidebar {
+    width: 270px;
+    min-width: 270px;
+    min-height: 100vh;
+
+    background: rgba(99, 59, 44, 1);
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 0;
+}
+
+
+/* =================================
+   LOGO
+================================= */
+
+.admin-logo {
+    width: 100%;
+    height: 125px;
+    flex-shrink: 0;
+
+    background: transparent;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px;
+}
+
+.admin-logo img {
+    width: 185px;
+    height: 95px;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* =================================
+   SIDEBAR NAVIGATION
+================================= */
+
+.admin-nav {
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+
+    padding: 40px 15px;
+}
+
+.nav-link {
+    width: 100%;
+    min-height: 58px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 17px;
+
+    padding: 0 22px;
+
+    color: rgba(250, 245, 236, 1);
+
+    font-size: 14px;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    border-radius: 9px;
+
+    transition: 0.3s ease;
+}
+
+.nav-link i {
+    width: 22px;
+    font-size: 18px;
+    text-align: center;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: rgba(246, 216, 197, 1);
+    color: rgba(99, 59, 44, 1);
+}
+
+
+/* =================================
+   LOGOUT
+================================= */
+
+.logout-btn {
+    width: calc(100% - 30px);
+    min-height: 55px;
+
+    margin: auto 15px 30px;
+
+    padding: 0 22px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    background: transparent;
+
+    border: 1px solid rgba(246, 216, 197, 0.4);
+    border-radius: 9px;
+
+    color: rgba(250, 245, 236, 1);
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: rgba(246, 216, 197, 1);
+    color: rgba(99, 59, 44, 1);
+}
+
+
+/* =================================
+   MAIN CONTENT
+================================= */
+
+.admin-main {
+    flex: 1;
+    min-width: 0;
+
+    padding: 45px 45px;
+}
+
+
+/* =================================
+   WELCOME HEADING
+================================= */
+
+.welcome-heading {
+    margin-bottom: 45px;
+}
+
+.section-tag {
+    display: block;
+
+    color: rgba(166, 91, 59, 1);
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 13px;
+}
+
+.welcome-heading h1 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: 40px;
+    font-weight: 700;
+
+    color: rgba(99, 59, 44, 1);
+
+    margin-bottom: 12px;
+}
+
+.welcome-heading p {
+    font-size: 14px;
+    color: rgba(110, 101, 94, 1);
+}
+
+
+/* =================================
+   DASHBOARD CARDS
+================================= */
+
+.dashboard-cards {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    width: 100%;
+}
+
+
+/* =================================
+   SINGLE CARD
+================================= */
+
+.dashboard-card {
+    min-height: 210px;
+
+    background: rgba(255, 255, 255, 1);
+
+    border: 1px solid rgba(230, 218, 204, 1);
+
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px 15px;
+
+    text-align: center;
+
+    transition: 0.3s ease;
+}
+
+.dashboard-card:hover {
+    border-color: rgba(201, 166, 107, 1);
+    transform: translateY(-5px);
+}
+
+
+/* CARD ICON */
+
+.card-icon {
+    width: 58px;
+    height: 58px;
+
+    background: rgba(250, 235, 225, 1);
+
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: rgba(99, 59, 44, 1);
+
+    font-size: 23px;
+
+    margin-bottom: 15px;
+}
+
+
+/* CARD TITLE */
+
+.dashboard-card h3 {
+    font-size: 14px;
+    font-weight: 500;
+
+    color: rgba(110, 101, 94, 1);
+
+    margin-bottom: 10px;
+}
+
+
+/* CARD NUMBER */
+
+.dashboard-card h2 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: 32px;
+    font-weight: 700;
+
+    color: rgba(99, 59, 44, 1);
+}
+
+
+
+/* =====================================
+   MANAGE PRODUCTS SECTION
+===================================== */
+
+.manage-products {
+    margin-top: 65px;
+    width: 100%;
+}
+
+.manage-products-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.manage-products-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: rgba(99, 59, 44, 1);
+    margin: 8px 0;
+}
+
+.manage-products-heading p {
+    color: rgba(41, 35, 31, 0.65);
+    font-size: 14px;
+}
+
+.add-product-btn {
+    background: rgba(99, 59, 44, 1);
+    color: rgba(250, 245, 236, 1);
+    border: none;
+    padding: 13px 20px;
+    border-radius: 7px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.add-product-btn:hover {
+    background: rgba(166, 91, 59, 1);
+    transform: translateY(-2px);
+}
+
+.add-product-btn i {
+    margin-right: 7px;
+}
+
+
+/* =====================================
+   PRODUCT FORM
+===================================== */
+
+.product-form-container {
+    display: none;
+    background: rgba(255, 255, 255, 1);
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 35px;
+    border: 1px solid rgba(201, 166, 107, 0.3);
+    box-shadow: 0 5px 20px rgba(41, 35, 31, 0.05);
+}
+
+.product-form-container h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: rgba(99, 59, 44, 1);
+    margin-bottom: 25px;
+}
+
+#product-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(41, 35, 31, 1);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid rgba(201, 166, 107, 0.4);
+    border-radius: 7px;
+    outline: none;
+    background: rgba(250, 245, 236, 0.45);
+    color: rgba(41, 35, 31, 1);
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: rgba(166, 91, 59, 1);
+    background: rgba(255, 255, 255, 1);
+}
+
+.form-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.product-form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 12px;
+    margin-top: 5px;
+}
+
+.save-product-btn,
+.cancel-product-btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.save-product-btn {
+    background: rgba(99, 59, 44, 1);
+    color: rgba(250, 245, 236, 1);
+}
+
+.save-product-btn:hover {
+    background: rgba(166, 91, 59, 1);
+}
+
+.cancel-product-btn {
+    background: rgba(246, 216, 197, 0.5);
+    color: rgba(99, 59, 44, 1);
+}
+
+.cancel-product-btn:hover {
+    background: rgba(246, 216, 197, 1);
+}
+
+
+/* =====================================
+   PRODUCTS TABLE
+===================================== */
+
+.products-table-container {
+    background: rgba(255, 255, 255, 1);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(201, 166, 107, 0.25);
+    box-shadow: 0 5px 20px rgba(41, 35, 31, 0.04);
+}
+
+.products-table-container h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: rgba(99, 59, 44, 1);
+    margin-bottom: 22px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.products-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.products-table thead {
+    background: rgba(250, 245, 236, 1);
+}
+
+.products-table th {
+    padding: 16px 14px;
+    color: rgba(99, 59, 44, 1);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.products-table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid rgba(201, 166, 107, 0.2);
+    color: rgba(41, 35, 31, 0.85);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.products-table tbody tr:hover {
+    background: rgba(250, 245, 236, 0.55);
+}
+
+.products-table td img {
+    width: 55px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.products-table .action-btn {
+    border: none;
+    padding: 8px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+    font-size: 12px;
+}
+
+.edit-product-btn {
+    background: rgba(201, 166, 107, 0.2);
+    color: rgba(99, 59, 44, 1);
+}
+
+.delete-product-btn {
+    background: rgba(166, 91, 59, 0.12);
+    color: rgba(166, 91, 59, 1);
+}
+
+.edit-product-btn:hover {
+    background: rgba(201, 166, 107, 0.4);
+}
+
+.delete-product-btn:hover {
+    background: rgba(166, 91, 59, 0.25);
+}
+
+.empty-products {
+    text-align: center;
+    padding: 30px !important;
+    color: rgba(41, 35, 31, 0.55) !important;
+}
+
+
+
+/* =====================================
+   CUSTOMERS MANAGEMENT
+===================================== */
+
+.manage-customers {
+    margin-top: 55px;
+    padding-bottom: 40px;
+}
+
+.manage-customers-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.manage-customers-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+    color: rgba(99, 59, 44, 1);
+    margin: 8px 0;
+}
+
+.manage-customers-heading p {
+    font-size: 13px;
+    color: rgba(110, 101, 94, 1);
+}
+
+.customers-table-container {
+    background: rgba(255, 255, 255, 1);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(235, 225, 215, 1);
+    box-shadow: 0 4px 18px rgba(41, 35, 31, 0.04);
+}
+
+.customers-table-container h3 {
+    font-size: 17px;
+    color: rgba(41, 35, 31, 1);
+    margin-bottom: 20px;
+}
+
+.customers-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.customers-table th {
+    background: rgba(250, 245, 236, 1);
+    color: rgba(99, 59, 44, 1);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+.customers-table td {
+    padding: 16px 15px;
+    font-size: 13px;
+    color: rgba(65, 58, 52, 1);
+    border-bottom: 1px solid rgba(240, 234, 227, 1);
+}
+
+.customers-table tbody tr:hover {
+    background: rgba(250, 245, 236, 0.6);
+}
+
+.empty-customers {
+    text-align: center;
+    padding: 35px !important;
+    color: rgba(130, 120, 110, 1) !important;
+}
+
+
+
+/* =====================================
+   ADMIN MAIN LAYOUT
+===================================== */
+
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+    background: rgba(250, 245, 236, 1);
+}
+
+
+/* =====================================
+   SIDEBAR
+===================================== */
+
+.admin-sidebar {
+    width: 250px;
+    min-width: 250px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(99, 59, 44, 1);
+    padding: 25px 15px;
+
+    z-index: 1000;
+}
+
+
+/* LOGO */
+
+.admin-logo {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px 10px 35px;
+}
+
+.admin-logo img {
+    width: 165px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* NAVIGATION */
+
+.admin-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-nav .nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 14px 16px;
+
+    color: rgba(250, 245, 236, 1);
+    text-decoration: none;
+
+    font-size: 14px;
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+}
+
+.admin-nav .nav-link i {
+    width: 20px;
+    font-size: 16px;
+}
+
+.admin-nav .nav-link:hover,
+.admin-nav .nav-link.active {
+    background: rgba(201, 166, 107, 1);
+    color: rgba(41, 35, 31, 1);
+}
+
+
+/* LOGOUT */
+
+.logout-btn {
+    margin-top: auto;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    padding: 14px 16px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: transparent;
+    color: rgba(250, 245, 236, 1);
+
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: rgba(201, 166, 107, 1);
+    color: rgba(41, 35, 31, 1);
+}
+
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.admin-main {
+    width: calc(100% - 250px);
+    min-height: 100vh;
+
+    margin-left: 250px;
+    padding: 40px;
+}
+
+
+/* =====================================
+   SECTION SPACING
+===================================== */
+
+.dashboard-section,
+.manage-products,
+.manage-orders,
+.manage-customers {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+/* =================================
+   MANAGE ORDERS SECTION
+================================= */
+
+.manage-orders {
+    width: 100%;
+    margin-top: 55px;
+    margin-bottom: 40px;
+    padding-bottom: 40px;
+}
+
+.manage-orders-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.manage-orders-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+    color: rgba(99, 59, 44, 1);
+    margin: 8px 0;
+}
+
+.manage-orders-heading p {
+    font-size: 13px;
+    color: rgba(110, 101, 94, 1);
+}
+
+/* ORDERS TABLE CONTAINER */
+
+.orders-table-container {
+    width: 100%;
+    background: rgba(255, 255, 255, 1);
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(235, 225, 215, 1);
+    box-shadow: 0 4px 18px rgba(41, 35, 31, 0.04);
+    overflow: hidden;
+}
+
+.orders-table-container h3 {
+    font-size: 17px;
+    color: rgba(41, 35, 31, 1);
+    margin-bottom: 20px;
+}
+
+/* TABLE WRAPPER */
+
+.orders-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* ORDERS TABLE */
+
+.orders-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.orders-table th {
+    background: rgba(250, 245, 236, 1);
+    color: rgba(99, 59, 44, 1);
+    font-size: 12px;
+    font-weight: 600;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+.orders-table td {
+    padding: 16px 15px;
+    font-size: 13px;
+    color: rgba(65, 58, 52, 1);
+    border-bottom: 1px solid rgba(240, 234, 227, 1);
+    vertical-align: middle;
+}
+
+.orders-table tbody tr {
+    transition: 0.3s ease;
+}
+
+.orders-table tbody tr:hover {
+    background: rgba(250, 245, 236, 0.6);
+}
+
+/* EMPTY ORDERS */
+
+.empty-orders {
+    text-align: center;
+    padding: 35px !important;
+    color: rgba(130, 120, 110, 1) !important;
+}
+
+/* ORDER STATUS */
+
+.order-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: rgba(246, 216, 197, 0.5);
+    color: rgba(99, 59, 44, 1);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+.view-order-btn {
+    background: rgba(99, 59, 44, 1);
+    color: white;
+    border: none;
+    padding: 9px 13px;
+    border-radius: 6px;
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.view-order-btn:hover {
+    background: rgba(201, 166, 107, 1);
+    color: rgba(41, 35, 31, 1);
+}
+
+/* ORDER DETAILS MODAL */
+
+.order-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(41, 35, 31, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 2000;
+}
+
+.order-modal-content {
+    width: 100%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: rgba(250, 245, 236, 1);
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.order-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.order-modal-header h2 {
+    font-family: "Playfair Display", serif;
+    color: rgba(99, 59, 44, 1);
+}
+
+.order-modal-header button {
+    background: transparent;
+    border: none;
+    font-size: 22px;
+    color: rgba(99, 59, 44, 1);
+    cursor: pointer;
+}
+
+.order-detail-group {
+    background: white;
+    padding: 18px;
+    border-radius: 9px;
+    margin-bottom: 15px;
+}
+
+.order-detail-group h3 {
+    color: rgba(99, 59, 44, 1);
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.order-detail-group p {
+    font-size: 13px;
+    color: rgba(65, 58, 52, 1);
+    margin: 9px 0;
+}
+
+.order-product-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(235, 225, 215, 1);
+}
+
+.order-product-item h4 {
+    font-size: 13px;
+    color: rgba(41, 35, 31, 1);
+}
+
+.order-product-item strong {
+    font-size: 13px;
+    color: rgba(99, 59, 44, 1);
+}
+
+.order-total-details h3 {
+    margin-top: 15px;
+    border-top: 1px solid rgba(235, 225, 215, 1);
+    padding-top: 15px;
+}
+
+
+@media (max-width: 768px) {
+
+    .admin-sidebar {
+        width: 200px;
+        min-width: 200px;
+        padding: 20px 10px;
+    }
+
+    .admin-logo img {
+        width: 145px;
+    }
+
+    .admin-main {
+        width: calc(100% - 200px);
+        margin-left: 200px;
+        padding: 25px 18px;
+    }
+
+    .welcome-heading h1 {
+        font-size: 32px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .dashboard-card {
+        min-height: 180px;
+    }
+
+    .manage-products-heading,
+    .manage-orders-heading,
+    .manage-customers-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #product-form {
+        grid-template-columns: 1fr;
+    }
+
+    .product-form-container {
+        padding: 20px;
+    }
+
+    .products-table-container,
+    .orders-table-container,
+    .customers-table-container {
+        padding: 15px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        position: relative;
+        width: 100%;
+        min-width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: 12px;
+    }
+
+    .admin-logo {
+        padding: 5px 10px 15px;
+    }
+
+    .admin-logo img {
+        width: 135px;
+    }
+
+    .admin-nav {
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .admin-nav .nav-link {
+        width: auto;
+        min-height: 42px;
+        padding: 10px 12px;
+        gap: 7px;
+        font-size: 11px;
+    }
+
+    .admin-nav .nav-link i {
+        font-size: 13px;
+        width: auto;
+    }
+
+    .logout-btn {
+        width: 100%;
+        margin: 15px 0 0;
+        justify-content: center;
+        min-height: 42px;
+        padding: 10px;
+    }
+
+    .admin-main {
+        width: 100%;
+        margin-left: 0;
+        padding: 25px 15px;
+    }
+
+    .welcome-heading {
+        margin-bottom: 25px;
+    }
+
+    .welcome-heading h1 {
+        font-size: 27px;
+    }
+
+    .welcome-heading p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .section-tag {
+        font-size: 10px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .dashboard-card {
+        min-height: 160px;
+    }
+
+    .dashboard-card h2 {
+        font-size: 28px;
+    }
+
+    .manage-products,
+    .manage-orders,
+    .manage-customers {
+        margin-top: 35px;
+    }
+
+    .manage-products-heading h2,
+    .manage-orders-heading h2,
+    .manage-customers-heading h2 {
+        font-size: 23px;
+    }
+
+    .manage-products-heading p,
+    .manage-orders-heading p,
+    .manage-customers-heading p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .add-product-btn {
+        width: 100%;
+    }
+
+    .product-form-container {
+        padding: 15px;
+    }
+
+    .product-form-actions {
+        flex-direction: column;
+    }
+
+    .save-product-btn,
+    .cancel-product-btn {
+        width: 100%;
+    }
+
+    .products-table-container,
+    .orders-table-container,
+    .customers-table-container {
+        padding: 12px;
+    }
+
+    .products-table th,
+    .products-table td,
+    .orders-table th,
+    .orders-table td,
+    .customers-table th,
+    .customers-table td {
+        padding: 12px 10px;
+        font-size: 11px;
+    }
+
+    .order-modal-content {
+        padding: 18px;
+    }
+
+}

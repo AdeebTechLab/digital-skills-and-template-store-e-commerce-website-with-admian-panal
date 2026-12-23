@@ -1,0 +1,348 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FormNest | Business Templates</title>
+
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+
+        <a href="#home" class="logo">
+    <img src="../images/logo.png" alt="FormNest Logo">
+</a>
+
+      <nav class="navbar" id="navbar">
+    <a href="index.html">Home</a>
+    <a href="products.html" class="active">Products</a>
+    <a href="./product details.html">Product Details</a>
+    <a href="./Cart & Wishlist.html">Cart & Wishlist</a>
+    <a href="./checkout.html">Checkout</a>
+</nav>
+
+<div class="header-actions">
+
+    <a href="admin-login.html" class="admin-btn" title="Admin Panel">
+        <i class="fa-solid fa-user-shield"></i>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+</div>
+
+
+    </header>
+
+
+<!-- Products Hero Start -->
+
+<section class="products-hero">
+
+    <div class="products-hero-content">
+
+        <span class="products-hero-tag">
+            <i class="fa-solid fa-sparkles"></i>
+            OUR COLLECTION
+        </span>
+
+        <h1>
+            Explore Our
+            <span>Templates</span>
+        </h1>
+
+        <p>
+            Discover professional templates, useful resources
+            and digital assets to grow your business.
+        </p>
+
+       
+<a href="#catalog" class="all-products-btn">
+    View All Products
+</a>
+
+
+    </div>
+
+</section>
+
+<!-- Products Hero End -->
+
+
+<!-- Product Filters Start -->
+
+<section class="product-filters" id="filters">
+
+   
+<div class="filter-search">
+
+    <i class="fa-solid fa-magnifying-glass"></i>
+
+    <input
+        type="search"
+        id="product-search"
+        placeholder="Search products by name..."
+    >
+
+    <button type="button" class="search-btn">
+        Search
+    </button>
+
+</div>
+
+
+    <div class="filter-options">
+
+        <div class="category-filters">
+
+            <span class="filter-heading">Categories:</span>
+
+            <button class="filter-btn active" data-category="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-category="website">
+                Website Templates
+            </button>
+
+            <button class="filter-btn" data-category="ui">
+                UI Kits
+            </button>
+
+            <button class="filter-btn" data-category="ebooks">
+                E-Books
+            </button>
+
+            <button class="filter-btn" data-category="icons">
+                Icon Packs
+            </button>
+
+        </div>
+
+        <div class="price-filters">
+
+            <span class="filter-heading">Price:</span>
+
+            <button class="price-btn active" data-price="all">
+                All
+            </button>
+
+            <button class="price-btn" data-price="free">
+                Free
+            </button>
+
+            <button class="price-btn" data-price="paid">
+                Paid
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Product Filters End -->
+  
+<!-- Products Catalog Start -->
+<section class="catalog-section" id="catalog">
+
+    <div class="catalog-heading">
+        <span class="catalog-subtitle">
+            ✦ &nbsp; OUR PRODUCTS &nbsp; ✦
+        </span>
+
+        <h2>Explore All Products</h2>
+
+        <p>
+            Browse our collection of professional business resources.
+        </p>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="catalog-grid">
+
+        <!-- Product 1 -->
+<!-- Product 1 -->
+<div class="catalog-card" data-category="website" data-price="paid" onclick="openProductDetails('website')">            <div class="catalog-image">
+                <img src="../images/product-website.png" alt="Modern Business Template">
+
+                <span class="catalog-category">
+                    <i class="fa-solid fa-display"></i>
+                    Website Templates
+                </span>
+            </div>
+
+            <div class="catalog-info">
+                <h3>Modern Business Template</h3>
+                <span class="catalog-price paid">$12.99</span>
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+<div class="catalog-card" data-category="ui" data-price="free" onclick="openProductDetails('dashboard')">
+                <div class="catalog-image">
+                <img src="../images/product-dashboard.png" alt="Dashboard UI Kit">
+
+                <span class="catalog-category">
+                    <i class="fa-solid fa-border-all"></i>
+                    UI Kits
+                </span>
+            </div>
+
+            <div class="catalog-info">
+                <h3>Dashboard UI Kit</h3>
+                <span class="catalog-price free">Free</span>
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+<div class="catalog-card" data-category="ebooks" data-price="paid" onclick="openProductDetails('growth')">
+                <div class="catalog-image">
+                <img src="../images/product-growth.png" alt="Business Growth Guide">
+
+                <span class="catalog-category">
+                    <i class="fa-solid fa-book-open"></i>
+                    E-Books
+                </span>
+            </div>
+
+            <div class="catalog-info">
+                <h3>Business Growth Guide</h3>
+                <span class="catalog-price paid">$9.99</span>
+            </div>
+        </div>
+
+        <!-- Product 4 -->
+<div class="catalog-card" data-category="icons" data-price="free" onclick="openProductDetails('icons')">
+                <div class="catalog-image">
+                <img src="../images/product-icon-pack.png" alt="Premium Icon Pack">
+
+                <span class="catalog-category">
+                    <i class="fa-solid fa-star"></i>
+                    Icon Packs
+                </span>
+            </div>
+
+            <div class="catalog-info">
+                <h3>Premium Icon Pack</h3>
+                <span class="catalog-price free">Free</span>
+            </div>
+        </div>
+
+        <!-- Product 5 -->
+<div class="catalog-card" data-category="website" data-price="paid" onclick="openProductDetails('proposal')">
+                <div class="catalog-image">
+                <img src="../images/product-proposal.png" alt="Business Proposal Template">
+
+                <span class="catalog-category">
+                    <i class="fa-solid fa-display"></i>
+                    Website Templates
+                </span>
+            </div>
+
+            <div class="catalog-info">
+                <h3>Business Proposal Template</h3>
+                <span class="catalog-price paid">$14.99</span>
+            </div>
+        </div>
+
+        <!-- Product 6 -->
+<div class="catalog-card" data-category="website" data-price="paid" onclick="openProductDetails('portfolio')">
+                <div class="catalog-image">
+                <img src="../images/product-portfolio.png" alt="Creative Portfolio Template">
+
+                <span class="catalog-category">
+                    <i class="fa-solid fa-display"></i>
+                    Website Templates
+                </span>
+            </div>
+
+            <div class="catalog-info">
+                <h3>Creative Portfolio Template</h3>
+                <span class="catalog-price paid">$11.99</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- Products Catalog End -->
+
+   
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+            <a href="#home" class="footer-logo">
+                <img src="../images/logo.png" alt="FormNest Logo">
+            </a>
+
+            <p>
+                Your trusted destination for professional business
+                templates and ready-to-use digital resources.
+            </p>
+
+            <div class="footer-socials">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#catalog">Products</a>
+            <a href="#details">Product Details</a>
+            <a href="#cart">Cart & Wishlist</a>
+            <a href="#checkout">Checkout</a>
+        </div>
+
+        <!-- Categories -->
+        <div class="footer-column">
+            <h3>Categories</h3>
+            <a href="#categories">Website Templates</a>
+            <a href="#categories">UI Kits</a>
+            <a href="#categories">E-Books</a>
+            <a href="#categories">Icon Packs</a>
+        </div>
+
+        <!-- Help -->
+        <div class="footer-column">
+            <h3>Customer Support</h3>
+            <a href="#">Help Center</a>
+            <a href="#">FAQs</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 FormNest. All Rights Reserved.</p>
+
+        <span>Made for Better Business <i class="fa-solid fa-heart"></i></span>
+    </div>
+
+</footer>
+
+
+
+
+    <script src="../JS/script.js"></script>
+    <script src="../JS/products.js"></script>
+</body>
+</html>

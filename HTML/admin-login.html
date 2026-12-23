@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FormNest | Admin Login</title>
+<link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../CSS/admin-login.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <section class="admin-login-section">
+
+        <div class="admin-login-container">
+
+            <img src="../images/logo.png" alt="FormNest Logo">
+
+            <h1>Admin Login</h1>
+
+            <p>Sign in to access your dashboard.</p>
+
+            <form id="admin-login-form">
+
+                <div class="login-field">
+                    <label>Email Address</label>
+                    <input type="email" id="admin-email"
+                        placeholder="Enter admin email" required>
+                </div>
+
+                <div class="login-field">
+                    <label>Password</label>
+                    <input type="password" id="admin-password"
+                        placeholder="Enter password" required>
+                </div>
+
+                <p id="login-error"></p>
+
+                <button type="submit" id="login-btn">
+                    Login to Dashboard
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+
+<script src="../JS/firebase.js"></script>
+<script src="../JS/admin-login.js"></script>
+
+</body>
+</html>
